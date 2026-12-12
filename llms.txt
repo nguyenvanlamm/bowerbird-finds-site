@@ -1,0 +1,23 @@
+# Bowerbird Finds
+
+> Bowerbird Finds is a calm logic puzzle for iPhone, coming soon to the App Store. You send bowerbirds down from a fig tree to gather berries, feathers, shells, flowers and pebbles for their bowers. Every bird has a taste, and a find that suits two birds goes to whoever lands first, so the order you send them in is the puzzle. No ads, no tracking, no account, plays offline.
+
+## How it plays
+
+- Tap a bird with a clear way down. It lands on the perch log and takes the front find of every trail that suits its taste.
+- With three finds it flies home to its bower and frees its spot on the log.
+- Empty every trail to win. A full log, or a find that no bird still wants, loses the level; it restarts at once, with no timers and no lives.
+- Four kinds of birds: Colour-lovers (one colour), Kind-lovers (one kind of find), Picky birds (one exact find) and Jackdaws (only what no other bird still wants).
+- Three boosters, earned as you play: Call Back, Spare Twig and Whistle.
+
+## What is free
+
+- 120 levels in six groves. Fig Clearing and Creek Bend (40 levels) are free to play.
+- Two optional in-app purchases through the App Store: Far Groves ($3.99 in the US, one-time) opens the other four groves (80 levels); Field Kit ($1.99 in the US) adds 3 of each booster.
+- The game collects no data. Progress stays on the device.
+
+## Pages
+
+- [Home](https://nguyenvanlamm.github.io/bowerbird-finds-site/): what the game is, the birds, how it plays, screenshots, what is free and FAQ
+- [Support](https://nguyenvanlamm.github.io/bowerbird-finds-site/support.html): contact, how to play, purchases and restoring, progress, sound
+- [Privacy Policy](https://nguyenvanlamm.github.io/bowerbird-finds-site/privacy.html): what the game stores on the device and what it never collects
